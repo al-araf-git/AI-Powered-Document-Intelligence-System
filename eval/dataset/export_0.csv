@@ -1,0 +1,10 @@
+Invoice No,Invoice Date,Supplier,Customer,Description,Qty,Unit Price,Amount,Subtotal,Tax,Total,Currency
+INV-202603-1013,2026-03-08,Greenleaf Catering Co,Acme Holdings,Hand Sanitizer 500ml,1,4.2,4.2,333.2,0,333.2,BDT
+INV-202603-1013,2026-03-08,Greenleaf Catering Co,Acme Holdings,Delivery Charge,8,35,280,333.2,0,333.2,BDT
+INV-202603-1013,2026-03-08,Greenleaf Catering Co,Acme Holdings,A4 Copy Paper (box),2,24.5,49,333.2,0,333.2,BDT
+INV-202607-1014,2026-07-08,Blue River Supplies,Riverside Clinic,Hand Sanitizer 500ml,5,4.2,21,5619.2,561.92,6181.12,USD
+INV-202607-1014,2026-07-08,Blue River Supplies,Riverside Clinic,Thermometer Digital,4,18.9,75.6,5619.2,561.92,6181.12,USD
+INV-202607-1014,2026-07-08,Blue River Supplies,Riverside Clinic,Software License (annual),11,499,5489,5619.2,561.92,6181.12,USD
+INV-202607-1014,2026-07-08,Blue River Supplies,Riverside Clinic,Hand Sanitizer 500ml,8,4.2,33.6,5619.2,561.92,6181.12,USD
+INV-202608-1015,2026-08-12,Meghna Packaging Industries,Sunrise Home Health,Delivery Charge,10,35,350,1100,55,1155,GBP
+INV-202608-1015,2026-08-12,Meghna Packaging Industries,Sunrise Home Health,Consulting Hours,10,75,750,1100,55,1155,GBP

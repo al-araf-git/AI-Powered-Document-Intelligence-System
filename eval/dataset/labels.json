@@ -1,0 +1,2419 @@
+[
+  {
+    "file": "digital_0_0.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1000",
+        "invoice_date": "2026-05-04",
+        "supplier_name": "Summit Medical Supply",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 616.5,
+        "tax": 0,
+        "total": 616.5,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 7,
+            "unit_price": 24.5,
+            "amount": 171.5
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 5,
+            "unit_price": 89,
+            "amount": 445
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "digital_0_1.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202610-1001",
+        "invoice_date": "2026-10-15",
+        "supplier_name": "Blue River Supplies",
+        "customer_name": "Acme Holdings",
+        "subtotal": 986.4,
+        "tax": 147.96,
+        "total": 1134.36,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 11,
+            "unit_price": 75,
+            "amount": 825
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 2,
+            "unit_price": 4.2,
+            "amount": 8.4
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 12,
+            "unit_price": 12.75,
+            "amount": 153
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "digital_0_2.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202607-1002",
+        "invoice_date": "2026-07-19",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 106.45,
+        "tax": 5.32,
+        "total": 111.77,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 2,
+            "unit_price": 2.35,
+            "amount": 4.7
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 6,
+            "unit_price": 2.35,
+            "amount": 14.1
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 1,
+            "unit_price": 24.5,
+            "amount": 24.5
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 10,
+            "unit_price": 4.2,
+            "amount": 42
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 9,
+            "unit_price": 2.35,
+            "amount": 21.15
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "multi_invoice_0.pdf",
+    "kind": "pdf-multi",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1003",
+        "invoice_date": "2026-05-06",
+        "supplier_name": "Meghna Packaging Industries",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 294.7,
+        "tax": 44.21,
+        "total": 338.91,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 3,
+            "unit_price": 24.5,
+            "amount": 73.5
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 2,
+            "unit_price": 35,
+            "amount": 70
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 8,
+            "unit_price": 18.9,
+            "amount": 151.2
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202604-1004",
+        "invoice_date": "2026-04-09",
+        "supplier_name": "Blue River Supplies",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 168.45,
+        "tax": 12.63,
+        "total": 181.08,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 12,
+            "unit_price": 2.35,
+            "amount": 28.2
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 11,
+            "unit_price": 12.75,
+            "amount": 140.25
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202603-1005",
+        "invoice_date": "2026-03-07",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 892.2,
+        "tax": 66.92,
+        "total": 959.12,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 6,
+            "unit_price": 2.35,
+            "amount": 14.1
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 4,
+            "unit_price": 18.9,
+            "amount": 75.6
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 7,
+            "unit_price": 12.75,
+            "amount": 89.25
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 3,
+            "unit_price": 12.75,
+            "amount": 38.25
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 9,
+            "unit_price": 75,
+            "amount": 675
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202605-1006",
+        "invoice_date": "2026-05-02",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 3064.85,
+        "tax": 306.49,
+        "total": 3371.34,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 5,
+            "unit_price": 2.35,
+            "amount": 11.75
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 2,
+            "unit_price": 12.75,
+            "amount": 25.5
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 8,
+            "unit_price": 4.2,
+            "amount": 33.6
+          },
+          {
+            "description": "Software License (annual)",
+            "quantity": 6,
+            "unit_price": 499,
+            "amount": 2994
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "scanned_0.pdf",
+    "kind": "pdf-scanned",
+    "invoices": [
+      {
+        "invoice_number": "INV-202603-1007",
+        "invoice_date": "2026-03-11",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 674.6,
+        "tax": 50.6,
+        "total": 725.2,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 5,
+            "unit_price": 12.75,
+            "amount": 63.75
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 6,
+            "unit_price": 89,
+            "amount": 534
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 11,
+            "unit_price": 2.35,
+            "amount": 25.85
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 4,
+            "unit_price": 12.75,
+            "amount": 51
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "photo_0.png",
+    "kind": "image-png",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1008",
+        "invoice_date": "2026-05-26",
+        "supplier_name": "Blue River Supplies",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 1069.3,
+        "tax": 53.47,
+        "total": 1122.77,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 8,
+            "unit_price": 89,
+            "amount": 712
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 7,
+            "unit_price": 18.9,
+            "amount": 132.3
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 3,
+            "unit_price": 75,
+            "amount": 225
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "scan_0.jpg",
+    "kind": "image-jpg",
+    "invoices": [
+      {
+        "invoice_number": "INV-202608-1009",
+        "invoice_date": "2026-08-23",
+        "supplier_name": "Meghna Packaging Industries",
+        "customer_name": "Acme Holdings",
+        "subtotal": 1172.4,
+        "tax": 175.86,
+        "total": 1348.26,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Software License (annual)",
+            "quantity": 1,
+            "unit_price": 499,
+            "amount": 499
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 7,
+            "unit_price": 89,
+            "amount": 623
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 12,
+            "unit_price": 4.2,
+            "amount": 50.4
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "fax_0.tiff",
+    "kind": "image-tiff",
+    "invoices": [
+      {
+        "invoice_number": "INV-202611-1010",
+        "invoice_date": "2026-11-02",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 1290,
+        "tax": 129,
+        "total": 1419,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 6,
+            "unit_price": 215,
+            "amount": 1290
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "poor_quality_0.jpg",
+    "kind": "image-poor",
+    "invoices": [
+      {
+        "invoice_number": "INV-202606-1011",
+        "invoice_date": "2026-06-27",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 749.7,
+        "tax": 74.97,
+        "total": 824.67,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Delivery Charge",
+            "quantity": 4,
+            "unit_price": 35,
+            "amount": 140
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 7,
+            "unit_price": 18.9,
+            "amount": 132.3
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 11,
+            "unit_price": 24.5,
+            "amount": 269.5
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 11,
+            "unit_price": 18.9,
+            "amount": 207.9
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "incomplete_0.pdf",
+    "kind": "pdf-incomplete",
+    "invoices": [
+      {
+        "invoice_number": "INV-202609-1012",
+        "invoice_date": "2026-09-01",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": null,
+        "subtotal": 33.6,
+        "tax": null,
+        "total": 33.6,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 8,
+            "unit_price": 4.2,
+            "amount": 33.6
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "export_0.csv",
+    "kind": "csv",
+    "invoices": [
+      {
+        "invoice_number": "INV-202603-1013",
+        "invoice_date": "2026-03-08",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Acme Holdings",
+        "subtotal": 333.2,
+        "tax": 0,
+        "total": 333.2,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 1,
+            "unit_price": 4.2,
+            "amount": 4.2
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 8,
+            "unit_price": 35,
+            "amount": 280
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 2,
+            "unit_price": 24.5,
+            "amount": 49
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202607-1014",
+        "invoice_date": "2026-07-08",
+        "supplier_name": "Blue River Supplies",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 5619.2,
+        "tax": 561.92,
+        "total": 6181.12,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 5,
+            "unit_price": 4.2,
+            "amount": 21
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 4,
+            "unit_price": 18.9,
+            "amount": 75.6
+          },
+          {
+            "description": "Software License (annual)",
+            "quantity": 11,
+            "unit_price": 499,
+            "amount": 5489
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 8,
+            "unit_price": 4.2,
+            "amount": 33.6
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202608-1015",
+        "invoice_date": "2026-08-12",
+        "supplier_name": "Meghna Packaging Industries",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 1100,
+        "tax": 55,
+        "total": 1155,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Delivery Charge",
+            "quantity": 10,
+            "unit_price": 35,
+            "amount": 350
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 10,
+            "unit_price": 75,
+            "amount": 750
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "ledger_0.xlsx",
+    "kind": "xlsx",
+    "invoices": [
+      {
+        "invoice_number": "INV-202608-1016",
+        "invoice_date": "2026-08-01",
+        "supplier_name": "Atlas Office Solutions",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 638.1,
+        "tax": 47.86,
+        "total": 685.96,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 4,
+            "unit_price": 75,
+            "amount": 300
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 12,
+            "unit_price": 2.35,
+            "amount": 28.2
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 11,
+            "unit_price": 18.9,
+            "amount": 207.9
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 8,
+            "unit_price": 12.75,
+            "amount": 102
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202606-1017",
+        "invoice_date": "2026-06-16",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 3180,
+        "tax": 0,
+        "total": 3180,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 12,
+            "unit_price": 215,
+            "amount": 2580
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 8,
+            "unit_price": 75,
+            "amount": 600
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202607-1018",
+        "invoice_date": "2026-07-16",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 5482.5,
+        "tax": 822.38,
+        "total": 6304.88,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Software License (annual)",
+            "quantity": 10,
+            "unit_price": 499,
+            "amount": 4990
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 3,
+            "unit_price": 12.75,
+            "amount": 38.25
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 11,
+            "unit_price": 18.9,
+            "amount": 207.9
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 11,
+            "unit_price": 2.35,
+            "amount": 25.85
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 9,
+            "unit_price": 24.5,
+            "amount": 220.5
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202602-1019",
+        "invoice_date": "2026-02-22",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 514.7,
+        "tax": 38.6,
+        "total": 553.3,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Thermometer Digital",
+            "quantity": 3,
+            "unit_price": 18.9,
+            "amount": 56.7
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 8,
+            "unit_price": 35,
+            "amount": 280
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 2,
+            "unit_price": 89,
+            "amount": 178
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "legacy_0.xls",
+    "kind": "xls",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1020",
+        "invoice_date": "2026-05-04",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 28.2,
+        "tax": 1.41,
+        "total": 29.61,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 12,
+            "unit_price": 2.35,
+            "amount": 28.2
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202601-1021",
+        "invoice_date": "2026-01-24",
+        "supplier_name": "Blue River Supplies",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 1164.6,
+        "tax": 116.46,
+        "total": 1281.06,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 5,
+            "unit_price": 4.2,
+            "amount": 21
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 4,
+            "unit_price": 18.9,
+            "amount": 75.6
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 12,
+            "unit_price": 89,
+            "amount": 1068
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "digital_1_0.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202603-1022",
+        "invoice_date": "2026-03-24",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 1085.1,
+        "tax": 54.26,
+        "total": 1139.36,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 6,
+            "unit_price": 2.35,
+            "amount": 14.1
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 10,
+            "unit_price": 24.5,
+            "amount": 245
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 11,
+            "unit_price": 35,
+            "amount": 385
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 9,
+            "unit_price": 24.5,
+            "amount": 220.5
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 9,
+            "unit_price": 24.5,
+            "amount": 220.5
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "digital_1_1.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1023",
+        "invoice_date": "2026-05-27",
+        "supplier_name": "Summit Medical Supply",
+        "customer_name": "Acme Holdings",
+        "subtotal": 801,
+        "tax": 0,
+        "total": 801,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 9,
+            "unit_price": 89,
+            "amount": 801
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "digital_1_2.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202603-1024",
+        "invoice_date": "2026-03-26",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 3908.35,
+        "tax": 293.13,
+        "total": 4201.48,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 1,
+            "unit_price": 12.75,
+            "amount": 12.75
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 8,
+            "unit_price": 4.2,
+            "amount": 33.6
+          },
+          {
+            "description": "Software License (annual)",
+            "quantity": 3,
+            "unit_price": 499,
+            "amount": 1497
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 11,
+            "unit_price": 215,
+            "amount": 2365
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "multi_invoice_1.pdf",
+    "kind": "pdf-multi",
+    "invoices": [
+      {
+        "invoice_number": "INV-202609-1025",
+        "invoice_date": "2026-09-04",
+        "supplier_name": "Blue River Supplies",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 1759.7,
+        "tax": 131.98,
+        "total": 1891.68,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 3,
+            "unit_price": 215,
+            "amount": 645
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 7,
+            "unit_price": 18.9,
+            "amount": 132.3
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 1,
+            "unit_price": 24.5,
+            "amount": 24.5
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 11,
+            "unit_price": 18.9,
+            "amount": 207.9
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 10,
+            "unit_price": 75,
+            "amount": 750
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202606-1026",
+        "invoice_date": "2026-06-12",
+        "supplier_name": "Summit Medical Supply",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 334,
+        "tax": 16.7,
+        "total": 350.7,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 1,
+            "unit_price": 89,
+            "amount": 89
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 10,
+            "unit_price": 24.5,
+            "amount": 245
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202607-1027",
+        "invoice_date": "2026-07-23",
+        "supplier_name": "Meghna Packaging Industries",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 2753.25,
+        "tax": 412.99,
+        "total": 3166.24,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 8,
+            "unit_price": 89,
+            "amount": 712
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 7,
+            "unit_price": 12.75,
+            "amount": 89.25
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 6,
+            "unit_price": 89,
+            "amount": 534
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 12,
+            "unit_price": 89,
+            "amount": 1068
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 10,
+            "unit_price": 35,
+            "amount": 350
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202609-1028",
+        "invoice_date": "2026-09-27",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 3633,
+        "tax": 363.3,
+        "total": 3996.3,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 7,
+            "unit_price": 89,
+            "amount": 623
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 12,
+            "unit_price": 215,
+            "amount": 2580
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 2,
+            "unit_price": 215,
+            "amount": 430
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "scanned_1.pdf",
+    "kind": "pdf-scanned",
+    "invoices": [
+      {
+        "invoice_number": "INV-202603-1029",
+        "invoice_date": "2026-03-22",
+        "supplier_name": "Atlas Office Solutions",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 663.6,
+        "tax": 66.36,
+        "total": 729.96,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Delivery Charge",
+            "quantity": 5,
+            "unit_price": 35,
+            "amount": 175
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 11,
+            "unit_price": 2.35,
+            "amount": 25.85
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 4,
+            "unit_price": 75,
+            "amount": 300
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 2,
+            "unit_price": 75,
+            "amount": 150
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 1,
+            "unit_price": 12.75,
+            "amount": 12.75
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "photo_1.png",
+    "kind": "image-png",
+    "invoices": [
+      {
+        "invoice_number": "INV-202610-1030",
+        "invoice_date": "2026-10-10",
+        "supplier_name": "Atlas Office Solutions",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 171.5,
+        "tax": 17.15,
+        "total": 188.65,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 7,
+            "unit_price": 24.5,
+            "amount": 171.5
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "scan_1.jpg",
+    "kind": "image-jpg",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1031",
+        "invoice_date": "2026-05-02",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 2982.6,
+        "tax": 298.26,
+        "total": 3280.86,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 12,
+            "unit_price": 89,
+            "amount": 1068
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 4,
+            "unit_price": 215,
+            "amount": 860
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 11,
+            "unit_price": 89,
+            "amount": 979
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 4,
+            "unit_price": 18.9,
+            "amount": 75.6
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "fax_1.tiff",
+    "kind": "image-tiff",
+    "invoices": [
+      {
+        "invoice_number": "INV-202610-1032",
+        "invoice_date": "2026-10-09",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 2709.7,
+        "tax": 0,
+        "total": 2709.7,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Software License (annual)",
+            "quantity": 5,
+            "unit_price": 499,
+            "amount": 2495
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 2,
+            "unit_price": 2.35,
+            "amount": 4.7
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 6,
+            "unit_price": 35,
+            "amount": 210
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "poor_quality_1.jpg",
+    "kind": "image-poor",
+    "invoices": [
+      {
+        "invoice_number": "INV-202610-1033",
+        "invoice_date": "2026-10-20",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Acme Holdings",
+        "subtotal": 245,
+        "tax": 0,
+        "total": 245,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 10,
+            "unit_price": 24.5,
+            "amount": 245
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "incomplete_1.pdf",
+    "kind": "pdf-incomplete",
+    "invoices": [
+      {
+        "invoice_number": "INV-202602-1034",
+        "invoice_date": "2026-02-02",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": null,
+        "subtotal": 2150,
+        "tax": null,
+        "total": 2150,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 10,
+            "unit_price": 215,
+            "amount": 2150
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "export_1.csv",
+    "kind": "csv",
+    "invoices": [
+      {
+        "invoice_number": "INV-202608-1035",
+        "invoice_date": "2026-08-24",
+        "supplier_name": "Summit Medical Supply",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 2.35,
+        "tax": 0.35,
+        "total": 2.7,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 1,
+            "unit_price": 2.35,
+            "amount": 2.35
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202606-1036",
+        "invoice_date": "2026-06-06",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Acme Holdings",
+        "subtotal": 33.6,
+        "tax": 3.36,
+        "total": 36.96,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 8,
+            "unit_price": 4.2,
+            "amount": 33.6
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202609-1037",
+        "invoice_date": "2026-09-10",
+        "supplier_name": "Atlas Office Solutions",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 1043.8,
+        "tax": 104.38,
+        "total": 1148.18,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 2,
+            "unit_price": 215,
+            "amount": 430
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 11,
+            "unit_price": 35,
+            "amount": 385
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 8,
+            "unit_price": 2.35,
+            "amount": 18.8
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 5,
+            "unit_price": 4.2,
+            "amount": 21
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 10,
+            "unit_price": 18.9,
+            "amount": 189
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "ledger_1.xlsx",
+    "kind": "xlsx",
+    "invoices": [
+      {
+        "invoice_number": "INV-202604-1038",
+        "invoice_date": "2026-04-15",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 315.25,
+        "tax": 15.76,
+        "total": 331.01,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 11,
+            "unit_price": 12.75,
+            "amount": 140.25
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 5,
+            "unit_price": 35,
+            "amount": 175
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202607-1039",
+        "invoice_date": "2026-07-27",
+        "supplier_name": "Blue River Supplies",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 383.4,
+        "tax": 19.17,
+        "total": 402.57,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 5,
+            "unit_price": 75,
+            "amount": 375
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 2,
+            "unit_price": 4.2,
+            "amount": 8.4
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202608-1040",
+        "invoice_date": "2026-08-04",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 688.8,
+        "tax": 0,
+        "total": 688.8,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Delivery Charge",
+            "quantity": 8,
+            "unit_price": 35,
+            "amount": 280
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 10,
+            "unit_price": 35,
+            "amount": 350
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 3,
+            "unit_price": 4.2,
+            "amount": 12.6
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 11,
+            "unit_price": 4.2,
+            "amount": 46.2
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202602-1041",
+        "invoice_date": "2026-02-09",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 2319.4,
+        "tax": 347.91,
+        "total": 2667.31,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 11,
+            "unit_price": 89,
+            "amount": 979
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 11,
+            "unit_price": 89,
+            "amount": 979
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 2,
+            "unit_price": 89,
+            "amount": 178
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 6,
+            "unit_price": 18.9,
+            "amount": 113.4
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 2,
+            "unit_price": 35,
+            "amount": 70
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "legacy_1.xls",
+    "kind": "xls",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1042",
+        "invoice_date": "2026-05-15",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Acme Holdings",
+        "subtotal": 841.45,
+        "tax": 126.22,
+        "total": 967.67,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 7,
+            "unit_price": 2.35,
+            "amount": 16.45
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 11,
+            "unit_price": 75,
+            "amount": 825
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202603-1043",
+        "invoice_date": "2026-03-25",
+        "supplier_name": "Summit Medical Supply",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 1702.8,
+        "tax": 127.71,
+        "total": 1830.51,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 10,
+            "unit_price": 24.5,
+            "amount": 245
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 2,
+            "unit_price": 18.9,
+            "amount": 37.8
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 11,
+            "unit_price": 75,
+            "amount": 825
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 10,
+            "unit_price": 35,
+            "amount": 350
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 7,
+            "unit_price": 35,
+            "amount": 245
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "digital_2_0.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202603-1044",
+        "invoice_date": "2026-03-17",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Acme Holdings",
+        "subtotal": 535.9,
+        "tax": 0,
+        "total": 535.9,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Thermometer Digital",
+            "quantity": 7,
+            "unit_price": 18.9,
+            "amount": 132.3
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 5,
+            "unit_price": 35,
+            "amount": 175
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 4,
+            "unit_price": 18.9,
+            "amount": 75.6
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 12,
+            "unit_price": 12.75,
+            "amount": 153
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "digital_2_1.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202607-1045",
+        "invoice_date": "2026-07-14",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Acme Holdings",
+        "subtotal": 430,
+        "tax": 32.25,
+        "total": 462.25,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 2,
+            "unit_price": 215,
+            "amount": 430
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "digital_2_2.pdf",
+    "kind": "pdf-digital",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1046",
+        "invoice_date": "2026-05-25",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 4045,
+        "tax": 303.38,
+        "total": 4348.38,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 9,
+            "unit_price": 215,
+            "amount": 1935
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 9,
+            "unit_price": 215,
+            "amount": 1935
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 5,
+            "unit_price": 35,
+            "amount": 175
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "multi_invoice_2.pdf",
+    "kind": "pdf-multi",
+    "invoices": [
+      {
+        "invoice_number": "INV-202604-1047",
+        "invoice_date": "2026-04-06",
+        "supplier_name": "Meghna Packaging Industries",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 114.75,
+        "tax": 5.74,
+        "total": 120.49,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 9,
+            "unit_price": 12.75,
+            "amount": 114.75
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202611-1048",
+        "invoice_date": "2026-11-17",
+        "supplier_name": "Summit Medical Supply",
+        "customer_name": "Acme Holdings",
+        "subtotal": 157.05,
+        "tax": 15.71,
+        "total": 172.76,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 11,
+            "unit_price": 12.75,
+            "amount": 140.25
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 4,
+            "unit_price": 4.2,
+            "amount": 16.8
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202605-1049",
+        "invoice_date": "2026-05-21",
+        "supplier_name": "Meghna Packaging Industries",
+        "customer_name": "Acme Holdings",
+        "subtotal": 8507,
+        "tax": 0,
+        "total": 8507,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Software License (annual)",
+            "quantity": 8,
+            "unit_price": 499,
+            "amount": 3992
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 7,
+            "unit_price": 215,
+            "amount": 1505
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 7,
+            "unit_price": 215,
+            "amount": 1505
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 7,
+            "unit_price": 215,
+            "amount": 1505
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202611-1050",
+        "invoice_date": "2026-11-20",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 1245,
+        "tax": 93.38,
+        "total": 1338.38,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 8,
+            "unit_price": 75,
+            "amount": 600
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 3,
+            "unit_price": 215,
+            "amount": 645
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "scanned_2.pdf",
+    "kind": "pdf-scanned",
+    "invoices": [
+      {
+        "invoice_number": "INV-202602-1051",
+        "invoice_date": "2026-02-22",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 802.8,
+        "tax": 120.42,
+        "total": 923.22,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 4,
+            "unit_price": 12.75,
+            "amount": 51
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 12,
+            "unit_price": 18.9,
+            "amount": 226.8
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 7,
+            "unit_price": 75,
+            "amount": 525
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "photo_2.png",
+    "kind": "image-png",
+    "invoices": [
+      {
+        "invoice_number": "INV-202611-1052",
+        "invoice_date": "2026-11-15",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Acme Holdings",
+        "subtotal": 542.75,
+        "tax": 27.14,
+        "total": 569.89,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Delivery Charge",
+            "quantity": 9,
+            "unit_price": 35,
+            "amount": 315
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 1,
+            "unit_price": 215,
+            "amount": 215
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 1,
+            "unit_price": 12.75,
+            "amount": 12.75
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "scan_2.jpg",
+    "kind": "image-jpg",
+    "invoices": [
+      {
+        "invoice_number": "INV-202604-1053",
+        "invoice_date": "2026-04-10",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 1047.7,
+        "tax": 78.58,
+        "total": 1126.28,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 11,
+            "unit_price": 24.5,
+            "amount": 269.5
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 3,
+            "unit_price": 75,
+            "amount": 225
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 12,
+            "unit_price": 2.35,
+            "amount": 28.2
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 7,
+            "unit_price": 75,
+            "amount": 525
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "fax_2.tiff",
+    "kind": "image-tiff",
+    "invoices": [
+      {
+        "invoice_number": "INV-202609-1054",
+        "invoice_date": "2026-09-12",
+        "supplier_name": "Dhaka Print House",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 1537.25,
+        "tax": 115.29,
+        "total": 1652.54,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 9,
+            "unit_price": 12.75,
+            "amount": 114.75
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 11,
+            "unit_price": 24.5,
+            "amount": 269.5
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 8,
+            "unit_price": 89,
+            "amount": 712
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 9,
+            "unit_price": 24.5,
+            "amount": 220.5
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 9,
+            "unit_price": 24.5,
+            "amount": 220.5
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "poor_quality_2.jpg",
+    "kind": "image-poor",
+    "invoices": [
+      {
+        "invoice_number": "INV-202603-1055",
+        "invoice_date": "2026-03-21",
+        "supplier_name": "Summit Medical Supply",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 210.25,
+        "tax": 0,
+        "total": 210.25,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Delivery Charge",
+            "quantity": 2,
+            "unit_price": 35,
+            "amount": 70
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 11,
+            "unit_price": 12.75,
+            "amount": 140.25
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "incomplete_2.pdf",
+    "kind": "pdf-incomplete",
+    "invoices": [
+      {
+        "invoice_number": "INV-202604-1056",
+        "invoice_date": "2026-04-11",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": null,
+        "subtotal": 3007,
+        "tax": null,
+        "total": 3007,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 10,
+            "unit_price": 89,
+            "amount": 890
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 12,
+            "unit_price": 89,
+            "amount": 1068
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 2,
+            "unit_price": 35,
+            "amount": 70
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 11,
+            "unit_price": 89,
+            "amount": 979
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "export_2.csv",
+    "kind": "csv",
+    "invoices": [
+      {
+        "invoice_number": "INV-202608-1057",
+        "invoice_date": "2026-08-09",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 3646.25,
+        "tax": 273.47,
+        "total": 3919.72,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 10,
+            "unit_price": 215,
+            "amount": 2150
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 4,
+            "unit_price": 215,
+            "amount": 860
+          },
+          {
+            "description": "Printer Toner HP 26A",
+            "quantity": 5,
+            "unit_price": 89,
+            "amount": 445
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 8,
+            "unit_price": 12.75,
+            "amount": 102
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 7,
+            "unit_price": 12.75,
+            "amount": 89.25
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202606-1058",
+        "invoice_date": "2026-06-04",
+        "supplier_name": "Harbor Logistics LLC",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 2395.85,
+        "tax": 119.79,
+        "total": 2515.64,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 2,
+            "unit_price": 75,
+            "amount": 150
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 1,
+            "unit_price": 2.35,
+            "amount": 2.35
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 5,
+            "unit_price": 18.9,
+            "amount": 94.5
+          },
+          {
+            "description": "Software License (annual)",
+            "quantity": 4,
+            "unit_price": 499,
+            "amount": 1996
+          },
+          {
+            "description": "Nitrile Gloves - M",
+            "quantity": 12,
+            "unit_price": 12.75,
+            "amount": 153
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202610-1059",
+        "invoice_date": "2026-10-16",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 2014,
+        "tax": 100.7,
+        "total": 2114.7,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 8,
+            "unit_price": 215,
+            "amount": 1720
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 12,
+            "unit_price": 24.5,
+            "amount": 294
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "ledger_2.xlsx",
+    "kind": "xlsx",
+    "invoices": [
+      {
+        "invoice_number": "INV-202606-1060",
+        "invoice_date": "2026-06-18",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 998,
+        "tax": 149.7,
+        "total": 1147.7,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Software License (annual)",
+            "quantity": 2,
+            "unit_price": 499,
+            "amount": 998
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202601-1061",
+        "invoice_date": "2026-01-21",
+        "supplier_name": "Meghna Packaging Industries",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 1120.5,
+        "tax": 0,
+        "total": 1120.5,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 9,
+            "unit_price": 24.5,
+            "amount": 220.5
+          },
+          {
+            "description": "Consulting Hours",
+            "quantity": 12,
+            "unit_price": 75,
+            "amount": 900
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202607-1062",
+        "invoice_date": "2026-07-06",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Sunrise Home Health",
+        "subtotal": 645,
+        "tax": 64.5,
+        "total": 709.5,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 3,
+            "unit_price": 215,
+            "amount": 645
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202607-1063",
+        "invoice_date": "2026-07-12",
+        "supplier_name": "Atlas Office Solutions",
+        "customer_name": "Acme Holdings",
+        "subtotal": 6051.65,
+        "tax": 453.87,
+        "total": 6505.52,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Thermometer Digital",
+            "quantity": 2,
+            "unit_price": 18.9,
+            "amount": 37.8
+          },
+          {
+            "description": "Software License (annual)",
+            "quantity": 12,
+            "unit_price": 499,
+            "amount": 5988
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 11,
+            "unit_price": 2.35,
+            "amount": 25.85
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "legacy_2.xls",
+    "kind": "xls",
+    "invoices": [
+      {
+        "invoice_number": "INV-202609-1064",
+        "invoice_date": "2026-09-27",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Cottage Care Services",
+        "subtotal": 105,
+        "tax": 5.25,
+        "total": 110.25,
+        "currency": "USD",
+        "line_items": [
+          {
+            "description": "Delivery Charge",
+            "quantity": 3,
+            "unit_price": 35,
+            "amount": 105
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202601-1065",
+        "invoice_date": "2026-01-04",
+        "supplier_name": "Atlas Office Solutions",
+        "customer_name": "Riverside Clinic",
+        "subtotal": 4272.5,
+        "tax": 213.63,
+        "total": 4486.13,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Thermometer Digital",
+            "quantity": 1,
+            "unit_price": 18.9,
+            "amount": 18.9
+          },
+          {
+            "description": "Delivery Charge",
+            "quantity": 10,
+            "unit_price": 35,
+            "amount": 350
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 6,
+            "unit_price": 215,
+            "amount": 1290
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 8,
+            "unit_price": 4.2,
+            "amount": 33.6
+          },
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 12,
+            "unit_price": 215,
+            "amount": 2580
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "crosscheck_supplier.pdf",
+    "kind": "pdf-multi",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1066",
+        "invoice_date": "2026-05-13",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 6034.2,
+        "tax": 301.71,
+        "total": 6335.91,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Software License (annual)",
+            "quantity": 11,
+            "unit_price": 499,
+            "amount": 5489
+          },
+          {
+            "description": "Software License (annual)",
+            "quantity": 1,
+            "unit_price": 499,
+            "amount": 499
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 11,
+            "unit_price": 4.2,
+            "amount": 46.2
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202607-1067",
+        "invoice_date": "2026-07-10",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Acme Holdings",
+        "subtotal": 444,
+        "tax": 33.3,
+        "total": 477.3,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 2,
+            "unit_price": 75,
+            "amount": 150
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 12,
+            "unit_price": 24.5,
+            "amount": 294
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202604-1068",
+        "invoice_date": "2026-04-17",
+        "supplier_name": "Northwind Traders Ltd",
+        "customer_name": "Acme Holdings",
+        "subtotal": 919.95,
+        "tax": 69,
+        "total": 988.95,
+        "currency": "GBP",
+        "line_items": [
+          {
+            "description": "Office Chair Ergonomic",
+            "quantity": 2,
+            "unit_price": 215,
+            "amount": 430
+          },
+          {
+            "description": "Thermometer Digital",
+            "quantity": 9,
+            "unit_price": 18.9,
+            "amount": 170.1
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 12,
+            "unit_price": 24.5,
+            "amount": 294
+          },
+          {
+            "description": "Shipping Cartons Large",
+            "quantity": 11,
+            "unit_price": 2.35,
+            "amount": 25.85
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "crosscheck_ledger.xlsx",
+    "kind": "xlsx",
+    "invoices": [
+      {
+        "invoice_number": "INV-202605-1066",
+        "invoice_date": "2026-05-13",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Lakeview Hospital",
+        "subtotal": 6034.2,
+        "tax": 301.71,
+        "total": 6335.91,
+        "currency": "BDT",
+        "line_items": [
+          {
+            "description": "Software License (annual)",
+            "quantity": 11,
+            "unit_price": 499,
+            "amount": 5489
+          },
+          {
+            "description": "Software License (annual)",
+            "quantity": 1,
+            "unit_price": 499,
+            "amount": 499
+          },
+          {
+            "description": "Hand Sanitizer 500ml",
+            "quantity": 11,
+            "unit_price": 4.2,
+            "amount": 46.2
+          }
+        ]
+      },
+      {
+        "invoice_number": "INV-202607-1067",
+        "invoice_date": "2026-07-10",
+        "supplier_name": "Greenleaf Catering Co",
+        "customer_name": "Acme Holdings",
+        "subtotal": 444,
+        "tax": 33.3,
+        "total": 487.3,
+        "currency": "EUR",
+        "line_items": [
+          {
+            "description": "Consulting Hours",
+            "quantity": 2,
+            "unit_price": 75,
+            "amount": 150
+          },
+          {
+            "description": "A4 Copy Paper (box)",
+            "quantity": 12,
+            "unit_price": 24.5,
+            "amount": 294
+          }
+        ]
+      }
+    ],
+    "expectFailure": false
+  },
+  {
+    "file": "corrupted.pdf",
+    "kind": "corrupted",
+    "invoices": [],
+    "expectFailure": true
+  },
+  {
+    "file": "blank.png",
+    "kind": "blank",
+    "invoices": [],
+    "expectFailure": true
+  }
+]
